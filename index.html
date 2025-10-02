@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pendaftaran</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.css" />
+</head>
+<body class="bg-gray-50 font-poppins">
+    <section id="hero" class="hero text-white text-center py-28 relative overflow-hidden">
+        <div class="container mx-auto px-4 relative z-10" data-aos="fade-up" data-aos-duration="1000">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 hero-title"></h1>
+            <p class="text-lg md:text-2xl opacity-90"></p>
+        </div>
+        <div class="hero-shapes" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="fireflies" aria-hidden="true"></div>
+        <div class="scroll-cue" data-aos="fade-in" data-aos-delay="300">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+    <section id="register" class="py-20">
+        <div class="container mx-auto px-4">
+            <h1 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Formulir Pendaftaran</h1>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="animate-reveal" data-aos="fade-right" data-aos-duration="800">
+                    <form id="registration-form" class="space-y-6 bg-white p-6 rounded-xl shadow form-panel">
+                        <div>
+                            <label for="regName" class="block text-gray-700 mb-2">Nama <span class="text-red-500">*</span></label>
+                            <input type="text" id="regName" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label for="regNim" class="block text-gray-700 mb-2">NIM <span class="text-red-500">*</span></label>
+                            <input type="text" id="regNim" name="nim" inputmode="numeric" pattern="\d+" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Hanya angka">
+                        </div>
+                        <div>
+                            <label for="regJurusan" class="block text-gray-700 mb-2">Jurusan (opsional)</label>
+                            <input type="text" id="regJurusan" name="jurusan" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label for="regAngkatan" class="block text-gray-700 mb-2">Angkatan (opsional)</label>
+                            <input type="text" id="regAngkatan" name="angkatan" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Contoh: 2023">
+                        </div>
+                        <div>
+                            <label for="regPhoto" class="block text-gray-700 mb-2">URL Foto (opsional)</label>
+                            <input type="url" id="regPhoto" name="photo" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="https://...">
+                        </div>
+                        <div>
+                            <label for="regPhotoFile" class="block text-gray-700 mb-2">Upload Foto (opsional)</label>
+                            <input type="file" id="regPhotoFile" name="photoFile" accept="image/*" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" capture>
+                            <p class="text-sm text-gray-500 mt-2">Anda bisa isi URL foto atau unggah dari file/galeri. Jika keduanya diisi, yang dipakai adalah foto unggahan.</p>
+                        </div>
+                        <button type="submit" class="btn-animated bg-blue-500 text-white py-3 px-8 rounded-full">Submit</button>
+                    </form>
+                </div>
+                <div class="animate-reveal" data-aos="fade-left" data-aos-duration="800">
+                    <h3 class="text-2xl font-semibold mb-6">Kartu Identitas Digital</h3>
+                    <div id="id-card-container" class="flex items-center justify-center card-zone">
+                        <div class="text-gray-500">Isi formulir untuk melihat kartu Anda di sini.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
